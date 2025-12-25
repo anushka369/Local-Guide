@@ -1,0 +1,17 @@
+{
+  "contextDirectory": "./contexts",
+  "autoReload": false,
+  "maxQueryLength": 500,
+  "queryTimeout": 5000,
+  "maxRecommendations": 5,
+  "includeExamples": false,
+  "verboseResponses": false,
+  "logLevel": "warn",
+  "logToFile": true,
+  "logFilePath": "./logs/production.log",
+  "promptSymbol": "> ",
+  "showWelcome": true,
+  "colorOutput": false,
+  "cacheEnabled": true,
+  "maxCacheSize": 200
+}

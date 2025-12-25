@@ -1,0 +1,17 @@
+{
+  "contextDirectory": "./contexts",
+  "autoReload": true,
+  "maxQueryLength": 1000,
+  "queryTimeout": 10000,
+  "maxRecommendations": 10,
+  "includeExamples": true,
+  "verboseResponses": true,
+  "logLevel": "debug",
+  "logToFile": true,
+  "logFilePath": "./logs/development.log",
+  "promptSymbol": "🌍 > ",
+  "showWelcome": true,
+  "colorOutput": true,
+  "cacheEnabled": true,
+  "maxCacheSize": 50
+}

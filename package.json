@@ -1,0 +1,47 @@
+{
+  "name": "local-culture-assistant",
+  "version": "1.0.0",
+  "description": "A culturally-aware assistant that provides local recommendations and translations",
+  "main": "dist/index.js",
+  "bin": {
+    "local-culture-assistant": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "start:dev": "ts-node src/index.ts --log-level debug",
+    "start:config": "ts-node src/index.ts --config",
+    "clean": "rm -rf dist",
+    "lint": "echo 'Linting not configured'",
+    "docs": "echo 'See examples/ directory for documentation'"
+  },
+  "keywords": ["culture", "local", "assistant", "translation", "recommendations", "travel", "slang"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "fast-check": "^3.15.0"
+  },
+  "dependencies": {
+    "yaml": "^2.3.0",
+    "gray-matter": "^4.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "contexts/**/*",
+    "examples/**/*",
+    "README.md",
+    "LICENSE"
+  ]
+}
